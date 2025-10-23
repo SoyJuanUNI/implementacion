@@ -1,0 +1,50 @@
+{
+  "device_imei": "UNKNOWN",
+  "timestamp": "20251018_215542",
+  "total_records": 1,
+  "records": [
+    {
+      "timestamp": 1760842542000,
+      "datetime": "2025-10-18T21:55:42-05:00",
+      "priority": 0,
+      "latitude": 2.9572583,
+      "longitude": -75.2985183,
+      "altitude": 452,
+      "angle": 0,
+      "satellites": 10,
+      "speed": 0,
+      "telemetry": {
+        "239": {
+          "value": 0,
+          "parameter": {
+            "name": "Estado_Ignicion",
+            "description": "Estado del motor",
+            "unit": "",
+            "type": "digital"
+          },
+          "raw_value": 0
+        },
+        "240": {
+          "value": 0,
+          "parameter": {
+            "name": "Estado_Movimiento",
+            "description": "Detección de movimiento",
+            "unit": "",
+            "type": "digital"
+          },
+          "raw_value": 0
+        },
+        "21": {
+          "value": 1280,
+          "parameter": {
+            "name": "GSM_Signal",
+            "description": "Intensidad señal red",
+            "unit": "",
+            "type": "analog"
+          },
+          "raw_value": 1280
+        }
+      }
+    }
+  ]
+}

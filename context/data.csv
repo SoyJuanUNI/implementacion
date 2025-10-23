@@ -1,0 +1,18 @@
+﻿Nombre del Dato;Parámetro (ID);Descripción;Valores Posibles;Unidad;Visualización
+Estado de Ignición;239;Indica si el motor está encendido o apagado;0 = Apagado, 1 = Encendido;-;Card con icono y color (Rojo/Verde)
+Estado de Movimiento;240;Detecta si el vehículo está en movimiento;0 = Detenido, 1 = En movimiento;-;Card con icono y animación
+Velocidad Actual;24;Velocidad del vehículo basada en GPS;0 - 350;km/h;Gauge/Velocímetro circular + valor numérico grande
+Ubicación GPS;387;Coordenadas ISO6709 del vehículo;Coordenadas;-;Mapa interactivo con pin del vehículo
+GSM señal;21;Intensidad de señal de red;1 - 5;;Icono de señal
+Revoluciones (RPM);36 ó 85;Velocidad de rotación del motor;0 - 16,384;RPM;Tacómetro circular con zona roja >4000
+Temperatura del Motor;32 ó 115;Temperatura del refrigerante;-60 a 127;°C;Termómetro con alertas (>100°C = Alerta)
+Carga del Motor;31;Porcentaje de carga actual del motor;0 - 100;%;Barra horizontal con colores
+Nivel de Aceite;1159;Nivel de aceite en el motor;0 - 100;%;Barra de progreso
+Nivel de Combustible;48 ó 89;Porcentaje de combustible en tanque;0 - 100;%;Tanque visual con nivel animado
+Combustible Usado (GPS);12;Combustible consumido calculado por GPS;0 - 4,294,967;L;Card numérico con tendencia
+Consumo instantáneo;60;Combustible promedio usado por hora;0 - 32767;L/h;Card numérico con tendencia
+Fallas OBD;281;Codigos de falla;codigos activos;-;Listado de fallas
+Odómetro Total;16 ó 87;Distancia total recorrida;0 - 2,147,483,647;m;Card con conversión a km (div 1000)
+Odómetro del Viaje;199;Distancia del viaje actual;0 - 2,147,483,647;m;Card con conversión a km (div 1000)
+Eventos;253;Tipo de evento de conducción;1=Aceleración, 2=Frenado, 3=Curva;-;Lista de eventos con iconos
+Valor G de Evento;254;Intensidad del evento de conducción;0 - 255;G*100;Card con escala de gravedad
